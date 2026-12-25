@@ -3185,6 +3185,21 @@
    "state": "unlisted",
    "winner": "away"
   },
+  "27ed1b89-7b3c-473f-a5a8-1009b1666e38": {
+   "awayMp": "0f5d906c-9f2b-4455-9a1a-5c6bf88f48c1",
+   "awayScore": 63,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "in26-x114",
+   "gameType": "tournament",
+   "homeMp": "d2103cea-dd2a-44a1-9f7b-8c050cd2baf7",
+   "homeScore": 56,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "28331744-e06f-4cfe-975e-9dcd998e7f5f": {
    "awayMp": "70ac62a2-3366-43c6-bae1-da3c0328b0cd",
    "awayScore": 66,
